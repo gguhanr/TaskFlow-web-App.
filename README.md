@@ -7,7 +7,7 @@ dashboard, list/kanban/calendar views, team workload, and analytics.
 Node.js/Express backend + MongoDB, connected by a JWT-based API.
   
 ---      
-
+  
 ## Features
    
 - Dashboard, list, kanban, and calendar views of your tasks
